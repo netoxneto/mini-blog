@@ -1,0 +1,11 @@
+h1{
+    color: blue;
+}
+
+div{
+    border: 1px solid rgb(39, 230, 22);
+    background-color: rgb(104, 67, 67);
+    border-radius: 10px;
+    padding: 10px;
+    color: rgb(255, 255, 255);
+}
